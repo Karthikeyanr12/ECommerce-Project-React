@@ -7,9 +7,12 @@ import MobileLogoWhite from '../assets/images/mobile-logo-white.png'
 
 export function Header({cart}){
     let totalQuantity=0;
-    cart.forEach((cartItem)=>{
-        totalQuantity+=cartItem.quantity;
-    })
+    if(cart){
+        cart.forEach((cartItem)=>{
+            totalQuantity+=cartItem.quantity;
+        })
+    }
+    
 
     return (
         <>
