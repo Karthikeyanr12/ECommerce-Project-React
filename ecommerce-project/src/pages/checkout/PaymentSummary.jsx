@@ -33,14 +33,14 @@ export function PaymentSummary({paymentSummary}) {
                     <div className="payment-summary-row">
                         <div>Estimated tax (10%):</div>
                         <div className="payment-summary-money">
-                            {paymentSummary.taxCents}
+                            {formatMoney(paymentSummary.taxCents)}
                         </div>
                     </div>
 
                     <div className="payment-summary-row total-row">
                         <div>Order total:</div>
                         <div className="payment-summary-money">
-                            {paymentSummary.totalCostCents}
+                            {formatMoney(paymentSummary.totalCostCents)}
                         </div>
                     </div>
 
