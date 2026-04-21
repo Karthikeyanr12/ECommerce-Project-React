@@ -17,7 +17,7 @@ export function PaymentSummary({paymentSummary, loadCart}) {
                 Payment Summary
             </div>
 
-            <div className="payment-summary-row">
+            <div className="payment-summary-row" data-testid="payment-summary" >
                 <div>Items ({paymentSummary.totalItems}):</div>
                 <div className="payment-summary-money">
                     {formatMoney(paymentSummary.productCostCents)}
@@ -55,7 +55,8 @@ export function PaymentSummary({paymentSummary, loadCart}) {
                     </div>
 
                     <button className="place-order-button button-primary"
-                        onClick={createOrder}>
+                        onClick={createOrder}
+                        data-testid="place-order">
                         Place your order
                     </button>
                 </>
