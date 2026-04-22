@@ -27,10 +27,7 @@ export function Header({cart}){
             <div className="header">
                 <div className="left-section">
                     <NavLink to="/" className="header-link">
-                        <img className="logo"
-                            src={LogoWhite}/>
-                        <img className="mobile-logo"
-                            src={MobileLogoWhite} />
+                        <p className='header-text'>E-COMMERCE APP</p>
                     </NavLink>
                 </div>
 

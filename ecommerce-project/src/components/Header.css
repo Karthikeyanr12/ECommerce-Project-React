@@ -150,3 +150,9 @@
 .orders-link.active{
   text-decoration: underline;
 }
+
+.header-text{
+  color: white;
+  font-size:19px;
+  font-weight: bold;
+}

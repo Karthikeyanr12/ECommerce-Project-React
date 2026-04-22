@@ -26,9 +26,15 @@
   width: 200px;
 }
 
-.checkout-header .logo {
-  height: 26px;
-  margin-top: 0px;
+.back-to-home {
+  text-decoration: none;
+  color: rgb(25, 135, 84);
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.back-to-home:hover{
+  text-decoration: underline;
 }
 
 .checkout-header .mobile-logo {
